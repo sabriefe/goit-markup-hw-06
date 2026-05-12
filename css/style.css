@@ -1,0 +1,975 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap');
+:root {
+    --iris: rgba(77, 90, 229, 1);
+    --ocean: rgba(64, 75, 191, 1);
+    --navyblue: rgba(46, 47, 66, 1);
+    --green: rgba(49, 208, 170, 1);
+    --slate: rgba(67, 68, 85, 1);
+    --ligthslate: rgba(142, 143, 153, 1);
+    --cornflower: rgba(231, 233, 252, 1);
+    --cloud: rgba(244, 244, 253, 1);
+    --dairy: rgba(252, 252, 252, 1);
+    --fontroboto: "Roboto", "arial", sans-serif;
+    --fontraleway: "Raleway", "arial", sans-serif;
+}
+p,h1,h2,h3,h4,h5,h6{margin: 0;}
+ul{list-style: none;}
+button{cursor: pointer;}
+*,*::before,*::after{box-sizing: border-box;}
+img,svg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+a{text-decoration: none;}
+/*.nav {
+    display: none;
+}*/
+.svgBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hmgMenu{
+    width: 24px;
+    height: 24px;
+    padding: 4.8px 3.6px;
+}
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin : 0 auto;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap : 149px;
+    padding: 16px;
+    border : 1px solid var(--cornflower);
+    box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16),
+    0 2px 1px rgba(46, 47, 66, 0.08);
+    position: relative;
+}
+.logo {
+    color : var(--iris);
+    font-family: var(--fontraleway);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: calc(21 / 18);
+    letter-spacing: 0.03rem;
+}
+header .logo span {
+    color : var(--navyblue);
+}
+.nav {
+    display: none;
+    position: absolute;
+    top : 0;
+    right: 0;
+    flex-direction: column;
+    z-index: 1;
+    background-color: white;
+    padding: 24px 24px 40px 16px;
+
+}
+.exit {
+    width: 24px;
+    height: 24px;
+    padding: 8px;
+    background-color: var(--cornflower);
+    border-radius: 50%;
+    border : 1px solid rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+}
+.nav-list {
+    display: flex;
+    flex-direction: column;
+    gap : 40px;
+    margin : 0;
+    padding: 0;
+    margin-top: 24px;
+}
+.navListItem {
+    font-family: var(--fontroboto);
+    font-weight: 700;
+    font-size : 36px;
+    line-height: calc( 40 / 36);
+    letter-spacing: 0.02rem;
+}
+.navListItem a {
+    color: var(--navyblue);
+}
+.address {
+    display: flex;
+    flex-direction: column;
+    gap : 24px;
+    margin-top : 168px;
+}
+.address a {
+    font-family: var(--fontroboto);
+    font-size : 20px;
+    line-height: calc(24 / 20);
+    letter-spacing: 0.02rem;
+    color : var(--slate);
+    font-style: normal;
+}
+.headerSocial {
+    display: flex;
+    gap : 40px;
+    margin-top: 48px;
+    padding: 0;
+}
+.socialItem {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    background-color: var(--iris);
+    border-radius: 50%;
+}
+.address a:hover{
+    color : var(--ocean);
+}
+.navListItem a:hover {
+    color : var(--ocean);
+}
+.socialItem:hover{
+    background-color: var(--ocean);
+}
+.exit:hover {
+    background-color: var(--ocean);
+    fill : white;
+}
+.active a{
+    color : var(--ocean);
+}
+/*****************Main****************/
+.secOne {
+    background : linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url('../images/office1x.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap : 72px;
+    align-items: center;
+}
+.secOne h2 {
+    color : white;
+    font-family: var(--fontroboto);
+    font-size: 36px;
+    line-height: calc(40 / 36);
+    font-weight: 700;
+    margin : 0 52px;
+    margin-top: 72px;
+    text-align: center;
+    letter-spacing: 0.02rem;
+}
+.secOne button {
+    background-color: var(--iris);
+    border: none;
+    color : white;
+    border-radius: 4px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+    font-family: var(--iris);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc( 24 / 16);
+    letter-spacing: 0.04rem;
+    padding: 16px 32px;
+    margin-bottom: 72px;
+
+}
+.secOne button:hover {
+    background-color: var(--ocean);
+}
+.logoCon {
+    display: none;
+    background-color: var(--cornflower);
+    border: 1px solid var(--ligthslate);
+    border-radius: 4px;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 100px;
+}
+.logoCon svg {
+    width: 64px;
+    height: 64px;
+}
+.secTwo {
+    padding: 0 16px;
+}
+.bussList {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+    margin: 96px auto;
+    padding: 0;
+}
+.bussListItem {
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+}
+.bussListItem h2 {
+    text-align: center;
+    font-family: var(--fontroboto);
+    font-size : 36px;
+    font-weight: 700;
+    line-height: calc(40 / 36);
+    letter-spacing: 0.02rem;
+    color : var(--navyblue);
+}
+.bussListItem p {
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+    color : var(--slate);
+}
+.secThree {
+    display: flex;
+    flex-direction: column;
+    gap : 72px;
+    align-items: center;
+    background-color: var(--cloud);
+}
+.secThree h2 {
+    margin-top: 96px;
+}
+.teamList {
+    display: flex;
+    flex-direction: column;
+    gap : 72px;
+    padding: 0;
+    margin-bottom: 96px;
+}
+.teamItem {
+    width: 264px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 2px 1px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16),
+    0 1px 6px rgba(46, 47, 66, 0.08);
+}
+.teamInfo {
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+    align-items: center;
+    margin : 32px 16px;
+}
+.conList {
+    display: flex;
+    gap : 24px;
+    padding: 0;
+}
+.teamItem img {
+    width: 264px;
+    height: 260px;
+}
+.conListItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--iris);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 12px;
+}
+.teamInfo h3 {
+    font-family: var(--fontroboto);
+    font-size : 20px;
+    font-weight: 500;
+    line-height: calc(24 / 20);
+    letter-spacing: 0.02rem;
+    color : var(--navyblue);
+}
+.teamInfo p {
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+    color : var(--slate);
+}
+.conListItem:hover {
+    background-color: var(--ocean);
+}
+.secThree h2 {
+    font-family: var(--fontroboto);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: calc(40 / 36);
+    letter-spacing: 0.02rem;
+}
+.tranImage {
+    position: relative;
+    overflow: hidden;
+}
+.tranImage img {
+    width: 288px;
+    height: 280px;
+}
+.portItem {
+    width: 288px;
+}
+.portList {
+    margin : 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap:72px;
+    margin-bottom: 96px;
+}
+.secFour {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap : 72px
+}
+.secFour h2{
+    margin-top: 96px;
+    font-family:  var(--fontroboto);
+    color : var(--navyblue);
+    font-size : 36px;
+    font-weight: 700;
+    line-height: calc(40 / 36);
+    letter-spacing: 0.02rem;
+}
+.subText {
+    width: 288px;
+    height: 280px;
+    position: absolute;
+    top:0;
+    left : 0;
+    transform: translateY(100%);
+    transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: var(--iris);
+    color : var(--cloud);
+    font-family: var(--fontroboto);
+    font-size : 16px;
+    font-weight: 400;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+    padding: 40px 32px;
+}
+.portItem:hover .subText{
+    transform: translateY(0);
+}
+.portItem:hover {
+    box-shadow: 0 2px 1px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16),
+    0 1px 6px rgba(46, 47, 66, 0.08);
+}
+.portCon {
+    padding : 32px 16px;
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+}
+.portCon p {
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+    color : var(--slate);
+}
+.portCon h3{
+font-family: var(--fontroboto);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: calc(24 / 20);
+    letter-spacing: 0.02rem;
+    color: var(--navyblue);
+}
+footer {
+    background-color: var(--navyblue);
+    display: flex;
+    flex-direction: column;
+    gap : 72px;
+    align-items: center;
+    padding: 96px 0;
+}
+.flogo{
+    color : var(--iris);
+    text-align: center;
+    font-family: var(--fontraleway);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: calc(21 / 18);
+    letter-spacing: 0.03rem;
+}
+.flogo span {
+    color : white;
+}
+fbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fbox-1 {
+    display: flex;
+    flex-direction: column;
+    gap : 16px;
+    max-width: 288px;
+}
+.fbox-1 p{
+    color : var(--cloud);
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+}
+.fsocial {
+    display: flex;
+    gap : 16px;
+    padding: 0;
+    margin: 0;
+}
+.fsocialItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 50%;
+    background-color: var(--iris);
+}
+.fsocialItem:hover {
+    background-color: var(--green);
+}
+.fbox-2 {
+    max-width: 288px;
+    display: flex;
+    flex-direction: column;
+    gap : 16px;
+}
+.fbox-2 p {
+    color : white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap : 16px;
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+}
+.fbox-3 {
+    max-width: 288px;
+    display: flex;
+    flex-direction: column;
+    gap : 16px;
+    align-items: center;
+    justify-content: center;
+}
+.fbox-3 p {
+    color : white;
+    text-align: center;
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+}
+.fbox-3 input[type='email'] {
+    width: 288px;
+    outline: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: 1px solid white;
+    background-color: transparent;
+    
+}
+.fbox-3 input[type='email']:hover,
+.fbox-3 input[type='email']:focus {
+    border-color: var(--green);
+}
+.fbox-3 input[type='email']::placeholder {
+    color : white;
+    font-family: var(--fontroboto);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: calc(24 / 12);
+    letter-spacing: 0.04rem;
+}
+.fbox-3 button{
+    color : white;
+    background-color: var(--iris);
+    border: none;
+    width: 165px;
+    display: flex;
+    gap : 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    padding: 8px 0;
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.04rem;
+}
+.fVecCon .fVec{
+    width: 24px;
+    height: 24px;
+}
+.fbox-3 button:hover {
+    background-color: var(--green);
+}
+.form {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    width: 288px;
+    top : 8px;
+    left : 50%;
+    background-color: white;
+    transform: translateX(-50%);
+    z-index: 1;
+    padding: 24px 16px;
+    background-color: rgba(252, 252, 252, 1);
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.14),
+    0 1px 3px rgba(0, 0, 0, 0.12),
+    0 2px 1px rgba(0, 0, 0, 0.2);
+}
+.formHead {
+    text-align: center;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.02rem;
+}
+.form .exit {
+    margin-right: 8px;
+}
+.modalIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    margin-left: 16px;
+}
+.label {
+    font-family: var(--fontroboto);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: calc(14 / 12);
+    letter-spacing: 0.04rem;
+    color : var(--ligthslate)
+}
+.inputSet {
+    width: 256px;
+    margin : 0;
+    padding: 0;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap : 8px;
+}
+.formSend {
+    margin-top: 24px;
+    align-self: center;
+    width: 169px;
+    height: 56px;
+    background-color: var(--iris);
+    border: none;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    color: white;
+    font-family: var(--fontroboto);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: calc(24 / 16);
+    letter-spacing: 0.04rem;
+}
+.inputCon {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    height: 40px;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+.textarea {
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    width: 100%;
+    outline: none;
+    height: 120px;
+    border-radius: 4px;
+    resize: none;
+    margin-top: 4px;
+    padding: 8px 16px;
+}
+.inputCon input {
+    border : none;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+.inputCon input::placeholder {
+    font-family: var(--fontroboto);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: calc(14 / 12);
+    letter-spacing: 0.04rem;
+    color: var(--ligthslate);
+}
+.iconUser {
+    width: 12px;
+    height: 12px;
+}
+.iconPhone {
+    width: 13px;
+    height: 13px;
+}
+.iconEmail {
+    width: 15px;
+    height: 12px;
+}
+.hidden {
+    display: none;
+}
+.modalCb {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+}
+.modalCb input:checked + .checkBox {
+    background-color: var(--ocean);
+}
+.modalCb input:checked+.checkBox .okSvg {
+    display: block;
+}
+.labelText {
+    font-family: var(--fontroboto);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: calc(14 /12);
+    letter-spacing: 0.04rem;
+    color : var(--ligthslate);
+}
+.labelText a {
+    color: var(--iris);
+    text-decoration: underline;
+}
+.checkBox {
+    width: 16px;
+    height: 16px;
+    border: 1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 4px;
+}
+.textarea::placeholder {
+    font-family: var(--fontroboto);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: calc(14 / 12);
+    letter-spacing: 0.04rem;
+    color: var(--ligthslate);
+}
+.okSvg {
+    width: 10px;
+    height: 8px;
+    display: none;
+}
+.is-Open {
+    display: flex;
+}
+@media screen and (min-width:768px){
+    .hmgMenu {
+        display: none;
+    }
+    .active {
+        position: relative;
+    }
+    .emptyCon{
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 4px;
+        background-color: var(--ocean);
+        left: 0;
+        top: 40px;
+        border-radius: 2px;
+    }
+    header {
+        position: static;
+        padding: 0;
+    }
+    header .logo {
+        margin: 24px 0 24px 16px;
+    }
+    .nav {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 0;
+        gap : 121px;
+        height: 100%;
+        margin-right: 16px;
+    }
+    .nav .exit {
+        display: none;
+    }
+    .nav .headerSocial {
+        display: none;
+    }
+    .nav-list {
+        flex-direction: row;
+        margin: 0;
+    }
+    .navListItem {
+        display: flex;
+        align-items: center;
+    }
+    .navListItem a{
+        font-size: 16px;
+        font-weight: 500;
+        line-height: calc(24 / 16);
+    }
+    .address {
+        margin: 0;
+        gap : 12px;
+    }
+    .address a {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: calc(14 / 12);
+    }
+    .secOne {
+        gap : 36px;
+    }
+    .secOne h2 {
+        font-weight: 700;
+        font-size : 56px;
+        line-height: calc(60 / 56);
+        margin : 0 136px;
+        margin-top : 112px;
+
+    }
+    .secOne button {
+        margin-bottom: 112px;
+    }
+    .bussList {
+        flex-direction: row;
+        flex-wrap: wrap;
+        row-gap: 72px;
+        column-gap: 24px;
+        margin: 120px auto;
+    }
+    .bussListItem {
+        flex-basis: calc(50% - 12px);
+    }
+    .bussListItem h2 {
+        text-align: start;
+    }
+    .teamList {
+        flex-wrap: wrap;
+        flex-direction: row;
+        row-gap: 64px;
+        column-gap: 24px;
+        max-width: 552px;
+        justify-content: center;
+    }
+    .teamItem {
+        width: 264px;
+    }
+    .portList{
+        flex-direction: row;
+        flex-wrap: wrap;
+        column-gap: 24px;
+        row-gap: 72px;
+        justify-content: center;
+        width: calc(2 * 356px + 24px);
+    }
+    .portItem{
+        flex-basis: calc(50% - 12px);
+        width: 356px;
+    }
+    .tranImage img {
+        width: 356px;
+        height: 300px;
+    }
+    .subText {
+        width: 356px;
+        height: 300px;
+    }
+    footer {
+        flex-direction: row;
+        flex-wrap: wrap;
+        row-gap: 72px;
+        column-gap: 24px;
+        padding-left: 108px;
+        align-items: baseline;
+    }
+    .flogo {
+        text-align: left;
+    }
+    .fbox-2 p {
+        text-align: left;
+    }
+    .fbox {
+        flex: 1 1 calc(50% - 12px);
+    }
+    .fbox-3 {
+        flex-direction: row;
+        max-width: 453px;
+        flex-wrap: wrap;
+        row-gap: 16px;
+        column-gap: 24px;
+    }
+    .fbox-3 input[type='email'] {
+        width: 264px;
+    }
+    .fbox-3 p {
+        flex-basis: 100%;
+        text-align: left;
+    }
+    .form {
+        width: 408px;
+        padding: 24px;
+    }
+    .inputSet{
+        width: 360px;
+    }
+    .form .exit {
+        margin-right: 0;
+    }
+}
+@media screen and (min-width : 1158px) {
+    header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 156px;
+        }
+    
+        header .logo {
+            margin: 24px 0;
+        }
+    
+        .address {
+            flex-direction: row;
+            gap: 40px;
+        }
+    
+        .address a {
+            white-space: nowrap;
+        }
+    
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex: 1;
+            margin: 0;
+        }
+        .secOne {
+            gap : 48px;
+        }
+        .secOne h2 {
+            margin: 0 472px;
+            margin-top: 188px;
+        }
+        .secOne button {
+            margin-bottom: 188px;
+        }
+        .secTwo {
+            padding: 0;
+        }
+        .bussList {
+            flex-wrap: nowrap;
+            gap : 24px;
+            justify-content: center;
+            margin: 120px auto;
+        }
+        .bussListItem {
+            max-width: 264px;
+            flex-basis: calc(25% - 18px);
+            gap : 8px;
+        }
+        .bussListItem h2 {
+            font-size: 20px;
+            font-weight: 500;
+            line-height: calc(24 / 20);
+        }
+        .bussListItem p {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: calc(24 / 16);
+        }
+        .logoCon{
+            display: flex;
+        }
+        .secThree h2 {
+            margin-top: 120px;
+        }
+        .teamList {
+            flex-wrap: nowrap;
+            column-gap: 24px;
+            max-width: calc(264px * 4 + 24px *3);
+            margin-bottom: 120px;
+        }
+        .secFour h2 {
+            margin-top: 120px;
+        }
+        .portList{
+            row-gap: 48px;
+            columns: 24px;
+            width: calc(360px * 3 + 2 * 24px);
+            margin-bottom: 120px;
+        }
+        .portItem{
+            flex-basis: calc((100% - 2 * 24px) / 3);
+        }
+        .tranImage {
+            width: 360px;
+            height: 300px;
+        }
+        .tranImage  img{
+            width: 360px;
+            height: 300px;
+        }
+        .subText {
+            width: 360px;
+            height: 300px;
+        }
+        footer {
+            padding: 100px 156px;
+            flex-wrap: nowrap;
+            gap : 80px;
+            padding-right: 0;
+        }
+        .fbox-2 {
+            margin-left: 40px;
+            max-width: 208px;
+        }
+}
+@media (min-resolution : 2dppx) {
+    .secOne {
+        background: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url('../images/office2x.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
